@@ -1,0 +1,33 @@
+# Personal files
+
+*.pdf
+*.doc
+*.docx
+
+# Google Apps Script local config
+
+.clasp.json
+
+# Node modules
+
+node_modules/
+
+# VS Code
+
+.vscode/
+
+# JetBrains IDEs
+
+.idea/
+
+# macOS
+
+.DS_Store
+
+# Windows
+
+Thumbs.db
+
+# Logs
+
+*.log
